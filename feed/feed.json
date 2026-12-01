@@ -1,6 +1,62 @@
 {
- "updatedAt": "2026-11-30T16:59:46.414Z",
+ "updatedAt": "2026-12-01T23:58:35.442Z",
  "changes": [
+  {
+   "id": "google-133dc352bff5",
+   "service": "google",
+   "url": "https://policies.google.com/privacy",
+   "detectedAt": "2026-12-01T23:58:35.442Z",
+   "impact": "medium",
+   "categories": [
+    "ads_tracking",
+    "location"
+   ],
+   "summary": "New wording touches: Ads and tracking, Location. 11 sentence(s) added, 11 removed.",
+   "evidence": [
+    "When Search Services Personalization is on, these services can provide results, curated feeds, and AI responses that are personalized to you based on info in your Google Account, including Search Services History.",
+    "And if you have Web & App Activity turned on, your activity from some other Google services is saved in your account so you can get more personalized experiences.",
+    "Location data saved in your history will be an area of at least 3 sq km, or expand until the area represents the locations of at least 1,000 people."
+   ],
+   "added": [
+    "And across our services, you can adjust your privacy settings (like history and personalization settings) to make choices about whether we save some types of data to your Google Account and how we use it.",
+    "Activity on Google services , such as from your searches",
+    "Places you label like home or work",
+    "When Search Services Personalization is on, these services can provide results, curated feeds, and AI responses that are personalized to you based on info in your Google Account, including Search Services History.",
+    "And if you have Web & App Activity turned on, your activity from some other Google services is saved in your account so you can get more personalized experiences.",
+    "Web & App Activity also has a subsetting that lets you control whether some information about your activity on other sites, apps, and devices that use Google services , such as visits to websites that partner with Google to run ads, is saved with Web & App Activity in your Google Account and used to improve Google services.",
+    "Location data saved in your history will be an area of at least 3 sq km, or expand until the area represents the locations of at least 1,000 people.",
+    "In some cases, depending on your personalization settings like Search Services Personalization, areas that you have searched from in the past may be used to estimate a relevant location for your search.",
+    "For example, when you’re signed in to your Google Account and have the Search Services Personalization control enabled, you can get more relevant search results that are based on your previous searches and activity from other Google services.",
+    "The Google app can use data that you have saved in other Google products to personalize your experience, depending on your settings.",
+    "For example, if you have searches stored in your Search Services History and have turned on your Search Services Personalization setting, the Google app can show you news articles and other information about your interests, like sports scores, based on your activity."
+   ],
+   "removed": [
+    "And across our services, you can adjust your privacy settings (like history and personalization controls) to make choices about whether we save some types of data to your Google account and how we use it.",
+    "Activity on Google services , such as from your searches or places you label like home or work",
+    "When Personalized Recommendations in Search services is on, these services can provide results, curated feeds, and AI responses that are personalized to you based on info in your Google Account, including Search Services History.",
+    "And if you have Web & App Activity turned on, your activity from some other Google services are saved in your account so you can get more personalized experiences.",
+    "Web & App Activity also has a subsetting that lets you control whether some information about your activity on other sites, apps, and devices that use Google services is saved with Web & App Activity in your Google Account and used to improve Google services.",
+    "When you search for something using a general area, your search will use an area of at least 3 sq km, or expand until the area represents the locations of at least 1,000 people.",
+    "In some cases, depending on your personalization settings like Personalized Recommendations in Search services, areas that you have searched from in the past may be used to estimate a relevant location for your search.",
+    "For example, when you’re signed in to your Google Account and have the Personalized Recommendations in Search services control enabled, you can get more relevant search results that are based on your previous searches and activity from other Google services.",
+    "Learn more about Personalized Recommendations in Search services .",
+    "The Google app can use data that you have stored in other Google products to show you personalized content, depending on your settings.",
+    "For example, if you have searches stored in your Search Services History and have turned on your Personalized Recommendations in Search services setting, the Google app can show you news articles and other information about your interests, like sports scores, based on your activity."
+   ],
+   "autoDetected": true,
+   "actions": [
+    {
+     "label": "Review ad personalization",
+     "url": "https://myadcenter.google.com",
+     "verified": false
+    },
+    {
+     "label": "Review activity controls",
+     "url": "https://myaccount.google.com/activitycontrols",
+     "verified": false
+    }
+   ]
+  },
   {
    "id": "meta-9c663cff3999",
    "service": "meta",
