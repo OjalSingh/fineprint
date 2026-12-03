@@ -244,3 +244,6 @@ If you do not have consent from your parent(s) or legal guardian(s) and your par
 Nothing in this Privacy Policy shall be construed as a waiver or limitation to statutory consumer rights that cannot be contractually limited under applicable laws.
 Other Jurisdictions
 In jurisdictions where the national or official language is not English, the version of the TikTok Privacy Policy in your local language may set out additional terms specific to your jurisdiction. Please also refer to the version of this Privacy Policy in your local language for further information.
+{"slardarClient":"slardarClient","bid":"tiktok_article_legal","env":"production","disableInit":true,"plugins":{"fmp":{"renderType":"SSR"},"tti":true,"performance":{"fp":true,"fcp":true,"fid":true,"mpfid":true,"lcp":true,"cls":true,"longtask":true},"jsError":{"onerror":true,"onunhandledrejection":true}},"sdkUrl":"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/browser.oci.js","domain":"https://mon16-normal-useast5.tiktokv.us","pluginPathPrefix":"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/plugins","pid":"legal"}
+{"region":"US-TTP","locale":"en","isCookieBannerDisabled":false}
+{"state":{},"config":{"url":"https://www.tiktok.com/api/legal-pages"}}

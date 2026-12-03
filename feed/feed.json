@@ -1,6 +1,28 @@
 {
- "updatedAt": "2026-12-01T23:58:35.442Z",
+ "updatedAt": "2026-12-03T05:07:54.522Z",
  "changes": [
+  {
+   "id": "tiktok-a83eb4df5417",
+   "service": "tiktok",
+   "url": "https://www.tiktok.com/legal/page/row/privacy-policy/en",
+   "detectedAt": "2026-12-03T05:07:54.522Z",
+   "impact": "medium",
+   "categories": [
+    "ads_tracking"
+   ],
+   "summary": "New wording touches: Ads and tracking. 3 sentence(s) added, 0 removed.",
+   "evidence": [
+    "{\"region\":\"US-TTP\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+   ],
+   "added": [
+    "{\"slardarClient\":\"slardarClient\",\"bid\":\"tiktok_article_legal\",\"env\":\"production\",\"disableInit\":true,\"plugins\":{\"fmp\":{\"renderType\":\"SSR\"},\"tti\":true,\"performance\":{\"fp\":true,\"fcp\":true,\"fid\":true,\"mpfid\":true,\"lcp\":true,\"cls\":true,\"longtask\":true},\"jsError\":{\"onerror\":true,\"onunhandledrejection\":true}},\"sdkUrl\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/browser.oci.js\"",
+    "{\"region\":\"US-TTP\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}",
+    "{\"state\":{},\"config\":{\"url\":\"https://www.tiktok.com/api/legal-pages\"}}"
+   ],
+   "removed": [],
+   "autoDetected": true,
+   "actions": []
+  },
   {
    "id": "google-133dc352bff5",
    "service": "google",
