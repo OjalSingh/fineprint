@@ -1,6 +1,43 @@
 {
- "updatedAt": "2026-12-18T11:24:05.562Z",
+ "updatedAt": "2026-12-19T10:49:51.186Z",
  "changes": [
+  {
+   "id": "x-2b2cb2838fda",
+   "service": "x",
+   "url": "https://x.com/en/privacy",
+   "detectedAt": "2026-12-19T10:49:51.186Z",
+   "impact": "low",
+   "categories": [],
+   "summary": "2 sentence(s) added, 13 removed. No sensitive topics detected, but read the diff.",
+   "evidence": [],
+   "added": [
+    "‎ >x< ‎ is a public platform",
+    "Take control of your privacy Adjust your settings"
+   ],
+   "removed": [
+    "Our services are not directed to children, and you may not use our services if you are under the age of 13.",
+    "You must also be old enough to consent to the processing of your personal data in your country (in some countries we may allow your parent or guardian to do so on your behalf ).",
+    "We do not knowingly collect personal information from children under 13.",
+    "If you become aware that your child has provided us with personal information without your consent, please contact us here .",
+    "If we become aware that a child under 13 has provided us with personal information, we take steps to remove such information and terminate the child’s account.",
+    "You can find additional resources for parents and teens here .",
+    "Our services are not directed to children, and you may not use our services if you are under the age of 13.",
+    "You must also be old enough to consent to the processing of your personal data in your country (in some countries we may allow your parent or guardian to do so on your behalf ).",
+    "We do not knowingly collect personal information from children under 13.",
+    "If you become aware that your child has provided us with personal information without your consent, please contact us here .",
+    "If we become aware that a child under 13 has provided us with personal information, we take steps to remove such information and terminate the child’s account.",
+    "You can find additional resources for parents and teens here .",
+    "Take control of your privacy"
+   ],
+   "autoDetected": true,
+   "actions": [
+    {
+     "label": "Privacy and safety settings",
+     "url": "https://x.com/settings/privacy_and_safety",
+     "verified": false
+    }
+   ]
+  },
   {
    "id": "tiktok-bc88429cac1f",
    "service": "tiktok",
