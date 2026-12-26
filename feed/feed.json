@@ -1,6 +1,28 @@
 {
- "updatedAt": "2026-12-25T12:18:21.754Z",
+ "updatedAt": "2026-12-26T11:44:08.513Z",
  "changes": [
+  {
+   "id": "tiktok-1ff73044fcd9",
+   "service": "tiktok",
+   "url": "https://www.tiktok.com/legal/page/row/privacy-policy/en",
+   "detectedAt": "2026-12-26T11:44:08.513Z",
+   "impact": "medium",
+   "categories": [
+    "ads_tracking"
+   ],
+   "summary": "New wording touches: Ads and tracking. 1 sentence(s) added, 1 removed.",
+   "evidence": [
+    "{\"region\":\"US-TTP2\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+   ],
+   "added": [
+    "{\"region\":\"US-TTP2\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+   ],
+   "removed": [
+    "{\"region\":\"US-TTP\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+   ],
+   "autoDetected": true,
+   "actions": []
+  },
   {
    "id": "x-2b2cb2838fda",
    "service": "x",
